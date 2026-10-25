@@ -1,5 +1,3 @@
-# Architecture
-
 BookMyMovie is a Laravel monolith that renders React pages through Inertia: navigation never reloads the page, and there is no separate API to keep in sync.
 
 ```mermaid

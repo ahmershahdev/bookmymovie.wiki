@@ -1,5 +1,3 @@
-# Film media
-
 Drop files into `public/` using the film's slug, then run `php artisan migrate` (or re-seed). `App\Support\MovieMedia` links whatever it finds.
 
 ```text

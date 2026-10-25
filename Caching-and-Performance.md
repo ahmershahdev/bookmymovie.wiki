@@ -1,5 +1,3 @@
-# Caching and performance
-
 ## Cache layers
 
 | Layer | What is cached | Lifetime and invalidation |

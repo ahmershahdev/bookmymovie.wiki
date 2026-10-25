@@ -1,5 +1,3 @@
-# Getting started
-
 ## Requirements
 
 - PHP 8.2+ with `gd`, `intl`, `pdo_mysql` and `openssl`

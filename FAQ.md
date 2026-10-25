@@ -1,5 +1,3 @@
-# FAQ
-
 **Is there a live demo?**
 No. BookMyMovie is a finished portfolio project and isn't hosted. `bookmymovie.ahmershah.dev` is only the configured canonical domain in the SEO files. Run it locally with [[Getting started|Getting-Started]].
 

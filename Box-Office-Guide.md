@@ -1,5 +1,3 @@
-# Box office guide
-
 The admin area lives at `/admin/login`. Every admin page has a built-in guide with step-by-step instructions.
 
 ## Roles

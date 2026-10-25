@@ -1,5 +1,3 @@
-# Security
-
 - **Headers:** strict nonce-based Content-Security-Policy, HSTS, `X-Frame-Options: DENY`, `nosniff` and a locked-down `Permissions-Policy`.
 - **Abuse:** rate limits on every sensitive route; account, IP and device bans (banning a member blocks every IP and browser they used); disposable-email blocking.
 - **Bots:** invisible reCAPTCHA v3, with the v2 checkbox only as a step-up when v3 is unsure.

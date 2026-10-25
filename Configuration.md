@@ -1,5 +1,3 @@
-# Configuration
-
 The site runs with no third-party keys. Each feature below stays off until its keys are set in `.env`.
 
 | Feature | `.env` keys |

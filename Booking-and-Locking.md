@@ -1,5 +1,3 @@
-# Booking and locking
-
 ## The booking flow
 
 ```mermaid
