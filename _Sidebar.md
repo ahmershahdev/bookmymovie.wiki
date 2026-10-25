@@ -3,6 +3,7 @@
 **Run it**
 - [[Getting started|Getting-Started]]
 - [[Configuration]]
+- [[Docker]]
 - [[Film media|Film-Media]]
 
 **How it works**
@@ -10,6 +11,8 @@
 - [[Booking and locking|Booking-and-Locking]]
 - [[Caching and performance|Caching-and-Performance]]
 - [[Security]]
+- [[SEO]]
+- [[Testing]]
 
 **Operate it**
 - [[Box office guide|Box-Office-Guide]]

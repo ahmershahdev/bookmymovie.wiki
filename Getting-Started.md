@@ -2,7 +2,7 @@
 
 - PHP 8.2+ with `gd`, `intl`, `pdo_mysql` and `openssl`
 - Composer 2
-- Node 20+
+- Node 20.19+ or 22.12+ (Vite 7)
 - MySQL 8 or MariaDB 10.4+
 
 ## Install
