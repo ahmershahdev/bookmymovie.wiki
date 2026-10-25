@@ -8,16 +8,16 @@ BookMyMovie is an open-source cinema ticketing platform for Pakistan, built with
 
 | Page | What it covers |
 | --- | --- |
-| [[Getting started|Getting-Started]] | Requirements, install, seed data, queue worker and scheduler |
-| [[Configuration]] | Every optional `.env` feature: payments, wallets, reCAPTCHA, web push, social sign-in |
-| [[Architecture]] | How the browser, Laravel, MySQL, the cache and the queue fit together |
-| [[Booking and locking|Booking-and-Locking]] | Seat holds, checkout, status transitions and why a seat can't be sold twice |
-| [[Caching and performance|Caching-and-Performance]] | The five cache layers, image and trailer delivery, code splitting |
-| [[Security]] | Headers, rate limits, bans, captchas, 2FA, signed QR codes |
-| [[Box office guide|Box-Office-Guide]] | The admin area: roles, analytics, refunds, ticket check, audit log |
-| [[Film media|Film-Media]] | Adding posters, backdrops and trailers for a film |
-| [[FAQ]] | Common questions about running and changing the project |
-| [[Write-ups]] | Project page, case study and security write-up |
+| [Getting started](Getting-Started) | Requirements, install, seed data, queue worker and scheduler |
+| [Configuration](Configuration) | Every optional `.env` feature: payments, wallets, reCAPTCHA, web push, social sign-in |
+| [Architecture](Architecture) | How the browser, Laravel, MySQL, the cache and the queue fit together |
+| [Booking and locking](Booking-and-Locking) | Seat holds, checkout, status transitions and why a seat can't be sold twice |
+| [Caching and performance](Caching-and-Performance) | The five cache layers, image and trailer delivery, code splitting |
+| [Security](Security) | Headers, rate limits, bans, captchas, 2FA, signed QR codes |
+| [Box office guide](Box-Office-Guide) | The admin area: roles, analytics, refunds, ticket check, audit log |
+| [Film media](Film-Media) | Adding posters, backdrops and trailers for a film |
+| [FAQ](FAQ) | Common questions about running and changing the project |
+| [Write-ups](Write-ups) | Project page, case study and security write-up |
 
 ## Read more
 
